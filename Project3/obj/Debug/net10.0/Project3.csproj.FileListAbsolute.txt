@@ -1,0 +1,14 @@
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\bin\Debug\net10.0\Project3.exe
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\bin\Debug\net10.0\Project3.deps.json
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\bin\Debug\net10.0\Project3.runtimeconfig.json
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\bin\Debug\net10.0\Project3.dll
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\bin\Debug\net10.0\Project3.pdb
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\Project3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\Project3.AssemblyInfoInputs.cache
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\Project3.AssemblyInfo.cs
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\Project3.csproj.CoreCompileInputs.cache
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\Project3.dll
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\refint\Project3.dll
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\Project3.pdb
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\Project3.genruntimeconfig.cache
+C:\Users\conra\Desktop\NumsProj\Project3\Project3\obj\Debug\net10.0\ref\Project3.dll
